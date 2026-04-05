@@ -1,0 +1,101 @@
+.veg-platinum-menu {
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 80px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+
+.veg-platinum-content {
+    width: 100%;
+    max-width: 1300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Main Columns */
+.platinum-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    margin-top: 20px;
+}
+
+.platinum-left,
+.platinum-right {
+    flex: 1;
+}
+
+/* Headings */
+.platinum-left h1,
+.platinum-right h2 {
+    font-size: 42px;
+    color: #14894d;
+    text-decoration: underline;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+/* Lists */
+.platinum-left ul,
+.platinum-right ul {
+    list-style-type: square;
+    padding-left: 25px;
+}
+
+.platinum-left li,
+.platinum-right li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 34px;
+    color: whitesmoke;
+    margin-bottom: 18px;
+    font-weight: 500;
+}
+
+/* Bottom special lines */
+.special-lines {
+    margin-top: 25px;
+}
+
+.green-line,
+.black-line {
+    font-size: 34px;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    margin: 12px 0;
+    padding-left: 10px;
+}
+
+.green-line {
+    color: #14894d;
+}
+
+.black-line {
+    color: white;
+}
+
+/* Bottom Images */
+.platinum-bottom-images {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 60px;
+    padding-bottom: 20px;
+}
+
+.platinum-bottom-images img {
+    width: 250px;
+    height: 170px;
+    object-fit: cover;
+    border: 2px solid rgba(70, 70, 70, 0.5);
+    padding: 8px;
+    background: white;
+}

@@ -1,0 +1,41 @@
+.beverages-bottom-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 80px 6%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+}
+
+.beverages-bottom-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.beverages-bottom-title {
+    display: inline-block;
+    background: #7ea53b;
+    color: black;
+    font-size: 24px;
+    font-weight: 700;
+    padding: 10px 24px;
+    margin-bottom: 20px;
+    border: 2px solid #d6d6d6;
+    width: fit-content;
+}
+
+.beverages-bottom-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.beverages-bottom-column ul li {
+    font-size: 22px;
+    font-weight: 500;
+    color: whitesmoke;
+    line-height: 1.8;
+}

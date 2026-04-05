@@ -1,0 +1,57 @@
+.sweets-desserts-section {
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px 40px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+
+.sweets-desserts-content {
+    width: 100%;
+    max-width: 1450px;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.sweet-column {
+    flex: 1;
+}
+
+.sweet-title {
+    background-color: #a8d83c;
+    color: #111;
+    font-size: 28px;
+    font-weight: 700;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-bottom: 20px;
+    border: 2px solid rgba(120, 120, 120, 0.35);
+}
+
+.mt {
+    margin-top: 30px;
+}
+
+.sweet-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sweet-column li {
+    font-size: 22px;
+    line-height: 1.8;
+    color: whitesmoke;
+    font-weight: 500;
+}
+
+/* aligns the top loose lists like image */
+.top-gap-list {
+    margin-top: 70px !important;
+}

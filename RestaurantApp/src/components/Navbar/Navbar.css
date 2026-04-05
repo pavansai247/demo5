@@ -1,0 +1,48 @@
+.navbar {
+    width: 100%;
+    background-color: #111;
+    padding: 14px 0;
+    font-family: 'Poppins', sans-serif;
+
+    position: sticky;
+    /* 🔥 KEY */
+    top: 0;
+    /* stick to top */
+    z-index: 1000;
+}
+
+/* inner layout */
+.navbar-inner {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* logo */
+.nav-logo img {
+    height: 60px;
+}
+
+/* links */
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #f5d547;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+    text-decoration: underline;
+    border-bottom: whitesmoke;
+    border-width: 2px;
+}
